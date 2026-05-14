@@ -1,0 +1,51 @@
+nav {
+    background-color: rgb(197, 208, 176);
+    text-align: center;
+}
+
+.Li {
+    background-color: rgba(209, 220, 196, 0.754);
+
+}
+
+.ou {
+    background-color: rgb(197, 208, 176);
+
+}
+
+.img {
+    text-align: left;
+   
+}
+
+hr {
+    width: 60px;
+    padding-right: 1500px;
+
+}
+
+h1 {
+    text-align: center;
+}
+
+
+h2 {
+    text-align: left;
+}
+
+h4 {
+    text-align: left;
+    padding-right: 150px;
+}
+
+.gel {
+    font-family: "Gelasio", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+}
+.ft{
+    background-color: rgb(197, 208, 176);
+    text-align: center;
+}
